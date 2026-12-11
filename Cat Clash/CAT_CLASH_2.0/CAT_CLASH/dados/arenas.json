@@ -1,0 +1,40 @@
+{
+  "arenas": [
+    {
+      "id": "pantano_nevoa",
+      "nome": "Pântano da Névoa",
+      "descricao": "Terreno úmido sob um céu cinzento e nublado.",
+      "ceu": [120, 140, 150],
+      "chao": [60, 82, 72],
+      "arbusto": [48, 84, 70],
+      "astro": [205, 210, 214]
+    },
+    {
+      "id": "planalto_tempestade",
+      "nome": "Planalto da Tempestade",
+      "descricao": "Rochedos e planícies abertas, com o céu carregado.",
+      "ceu": [88, 98, 118],
+      "chao": [96, 92, 88],
+      "arbusto": [74, 78, 80],
+      "astro": [190, 196, 210]
+    },
+    {
+      "id": "clareira_sol",
+      "nome": "Clareira do Sol",
+      "descricao": "Campo aberto e iluminado, sob um céu limpo.",
+      "ceu": [113, 163, 190],
+      "chao": [92, 128, 66],
+      "arbusto": [70, 118, 70],
+      "astro": [240, 220, 140]
+    },
+    {
+      "id": "caverna_sombra",
+      "nome": "Floresta da Sombra",
+      "descricao": "Mata densa e escura, com pouquíssima luz.",
+      "ceu": [38, 48, 56],
+      "chao": [40, 56, 46],
+      "arbusto": [28, 44, 40],
+      "astro": [150, 170, 160]
+    }
+  ]
+}
