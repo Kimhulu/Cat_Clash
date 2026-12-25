@@ -33,7 +33,7 @@ Se já houver progresso, o jogo pergunta se queres **Continuar** ou **Recomeçar
 | Bater por cima | G | . (ponto) |
 | Habilidade do clã | H | / (barra) |
 | Ultimate (energia cheia) | R | Shift direito |
-| Esquiva | Q | Ctrl direito |
+| Esquiva | Q | Alt Gr |
 
 Menus: setas ou W/S e ENTER, ou o rato. ESC volta. Na luta, ESC pausa.
 

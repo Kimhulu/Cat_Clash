@@ -316,6 +316,8 @@ def criar_gatos(dados1, dados2, indice, contra_boss):
 
 def apertou_tecla(tecla, gato, outro):
     # ações que acontecem uma vez a cada toque na tecla
+    if tecla == pygame.K_MODE:      # alguns computadores enviam o Alt Gr assim
+        tecla = pygame.K_RALT
     if tecla == gato.teclas["morder"]:
         gato.comecar_golpe("morder")
     elif tecla == gato.teclas["bater"]:
@@ -436,7 +438,7 @@ def lutar(tela, dados1, dados2, indice, contra_boss):
         if contra_boss:
             ajuda2 = "ESC pausa"
         else:
-            ajuda2 = "P2: setas mover/defender | , morder | . bater | Ctrl dir. esquiva | / habilidade | Shift dir. ultimate | ESC pausa"
+            ajuda2 = "P2: setas mover/defender | , morder | . bater | Alt Gr esquiva | / habilidade | Shift dir. ultimate | ESC pausa"
         escrever(tela, ajuda2, LARGURA // 2, ALTURA - 22, 14)
 
         if terminou:

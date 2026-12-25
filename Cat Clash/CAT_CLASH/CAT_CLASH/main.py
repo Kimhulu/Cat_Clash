@@ -299,8 +299,8 @@ def nome_da_tecla(tecla):
         return "SETA BAIXO"
     if nome == "RIGHT SHIFT":
         return "SHIFT DIR."
-    if nome == "RIGHT CTRL":
-        return "CTRL DIR."
+    if nome == "RIGHT ALT":
+        return "ALT GR"
     return nome
 
 

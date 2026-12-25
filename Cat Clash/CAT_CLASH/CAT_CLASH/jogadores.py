@@ -137,7 +137,7 @@ CONTROLES_P2 = {
     "bater": pygame.K_PERIOD,
     "habilidade": pygame.K_SLASH,
     "ultimate": pygame.K_RSHIFT,
-    "esquiva": pygame.K_RCTRL,
+    "esquiva": pygame.K_RALT,     # Alt Gr
 }
 
 
